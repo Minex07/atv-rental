@@ -39,9 +39,3 @@ pom.xml
 
 Demo login: user `Popescu`, password `Ion` (all data in the database is fictional).
 
-## Known limitations
-
-- The database user and password are written directly in `DatabaseConnection.java`.
-- Passwords are stored and compared in plain text.
-- The application does not check the stock or the dates before inserting a reservation, and neither does the database (see the limitations in `database/README.md`).
-- `pom.xml` lists JavaFX dependencies that the Swing interface does not use.

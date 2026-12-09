@@ -1,0 +1,11 @@
+id_client,nume,prenume,CNP,telefon,email,id_tip_plata
+1,Popescu,Ion,1234567890123,0712345678,ion.popescu@email.com,1
+2,Ionescu,Maria,2345678901234,0723456789,maria.ionescu@email.com,1
+3,Georgescu,Andrei,3456789012345,0734567890,andrei.georgescu@email.com,2
+4,Dumitru,Elena,4567890123456,0745678901,elena.dumitru@email.com,2
+5,Stan,Cristina,5678901234567,0756789012,cristina.stan@email.com,1
+6,Vasilescu,Mihai,6789012345678,0767890123,mihai.vasilescu@email.com,2
+7,Enache,Gabriel,7890123456789,0778901234,gabriel.enache@email.com,2
+8,Iliescu,Ana,8901234567890,0789012345,ana.iliescu@email.com,1
+9,Matei,Florin,9012345678901,0790123456,florin.matei@email.com,1
+10,Petrescu,Laura,0123456789012,0701234567,laura.petrescu@email.com,2

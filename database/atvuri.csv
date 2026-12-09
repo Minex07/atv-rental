@@ -1,0 +1,11 @@
+id_atv,marca,model,an_fabricatie,id_tip_atv,stoc,pret_pe_zi
+1,CFMoto,"CForce 520L",2022,1,4,350.00
+2,Can-Am,"Outlander 1000",2023,2,2,500.00
+3,Polaris,"Sportsman 570",2021,3,3,400.00
+4,TGB,"Blade 1000",2023,4,2,450.00
+5,Segway,"Snarler 500",2022,5,6,300.00
+6,CFMoto,"CForce 1000",2023,6,3,370.00
+7,Can-Am,"Renegade 650",2022,7,2,480.00
+8,Polaris,"Scrambler 1000",2021,8,5,320.00
+9,TGB,"Target 600",2022,9,2,460.00
+10,Segway,"Snarler 600",2024,10,2,550.00
